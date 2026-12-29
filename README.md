@@ -38,13 +38,12 @@ Use `sibilla-b` on Linux 5.6+ (x86-64 or AArch64). See [releases](docs/RELEASES.
 
 ### Produce the base with Sibilla E
 
-Run the following commands on the extraction host. Transfer the finished base directory to the builder host. Sibilla B reads the package directly.
+Run [Sibilla E](https://github.com/younidev-org/sibilla-extractor) on the extraction host. Transfer the finished base directory to the builder host for inspection and assembly.
 
 Use a single file or directory with one caller-supplied class. Set `--type` to `benign`, `malicious`, or `unknown`.
 
 ```sh
 sibilla-e extract corpus --files ./samples --type benign -j 4 -o ./base
-sibilla-b inspect ./base --json
 ```
 
 For sorted BFsort ZIP exports, use the Sibilla SQLite inventory to locate and verify each member. Labels and ClamAV verdicts come from the inventory.
@@ -67,6 +66,7 @@ Freeze the split before computing training weights. Keep the unweighted training
 To publish reviewed split memberships with Sibilla B, supply one assignment per selected SHA-256 in `splits.jsonl`, with `sample_id` and `split`. The output contains validated split memberships that join to the base feature views by `sample_id`.
 
 ```sh
+sibilla-b inspect ./base --json
 sibilla-b dataset assemble --base ./base --assignments ./splits.jsonl -o ./dataset
 ```
 

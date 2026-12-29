@@ -22,7 +22,7 @@ Training receives years before 2024, validation receives 2024, and test receives
 
 ## Thesis release checks
 
-Sibilla B supplies static observations, outcome accounting, and split materialization. A uniform baseline uses the approved training rows with equal weights. Use the same frozen profile and held-out identities for comparisons.
+Sibilla E supplies static observations and the outcome ledger. Sibilla B validates the package and publishes split memberships. A uniform baseline uses the approved training rows with equal weights. Use the same frozen profile and held-out identities for comparisons.
 
 - Reconcile requests, usable rows, and exclusions. Audit coverage by class, format, source, and trusted period, including unknown dates.
 - Review label evidence and related-file isolation before freezing the assignments. Exact hashes only establish exact deduplication.

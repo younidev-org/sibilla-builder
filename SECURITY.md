@@ -2,6 +2,8 @@
 
 [< Back to Sibilla Dataset Builder](README.md) • [Documentation Hub](docs/README.md)
 
+Sibilla E processes raw files. Sibilla B reads published feature packages and tables. Verify the source of a package before importing it. A checksum validates the bytes against the manifest, and the manifest needs a trusted source.
+
 ## Before you start
 
 - Use a dedicated VM/container for untrusted files, including benign-labeled samples.
@@ -11,7 +13,7 @@
 
 ## Understand the protection limits
 
-| The tool applies… | It does not provide… |
+| Sibilla E applies during extraction… | It does not provide… |
 | --- | --- |
 | Worker address-space, CPU, and file-descriptor limits | Complete protection from parser vulnerabilities |
 | Core-dump restrictions and `no_new_privs` | Full filesystem isolation |
