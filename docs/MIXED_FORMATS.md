@@ -5,7 +5,7 @@
 ## Extract loose files
 
 ```sh
-sibilla-b extract corpus --files ./samples --type benign -j 4 -o ./base
+sibilla-e extract corpus --files ./samples --type benign -j 4 -o ./base
 sibilla-b inspect ./base --json --columns
 ```
 
@@ -14,7 +14,7 @@ Files are discovered recursively, symlinks are skipped, and duplicate paths rema
 ## Extract from the Sibilla SQLite inventory
 
 ```sh
-sibilla-b extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
+sibilla-e extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
   --archive-root ./exports -j 4 -o ./base
 ```
 
@@ -29,7 +29,7 @@ The inventory's nullable `is_malware` and `clamav_detected` fields supply the cl
 ### Read legacy BFsort export tables
 
 ```sh
-sibilla-b extract corpus --bfsort-sqlite ./catalog.sqlite \
+sibilla-e extract corpus --bfsort-sqlite ./catalog.sqlite \
   --root ./exports --type malicious -j 4 -o ./base
 ```
 
@@ -40,7 +40,7 @@ The legacy input reads `export_entries` and `occurrences`. It resolves ZIP paths
 Both SQLite inputs accept a supplemental request manifest and an independent file root.
 
 ```sh
-sibilla-b extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
+sibilla-e extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
   --archive-root ./exports --format pdf --year 2022,2023 \
   --additional-requests ./benign.jsonl --additional-root ./benign-pdfs \
   --resume -j 4 -o ./pdf-base
@@ -61,9 +61,9 @@ When a request and a scan file supply verdicts for the same sample, a known stat
 ## Extract from BFsort objects or a request manifest
 
 ```sh
-sibilla-b extract corpus --bfsort-query query.json --root ./bfsort-repo \
+sibilla-e extract corpus --bfsort-query query.json --root ./bfsort-repo \
   --type malicious -o ./base
-sibilla-b extract corpus -i requests.jsonl --root ./samples -o ./manifest-base
+sibilla-e extract corpus -i requests.jsonl --root ./samples -o ./manifest-base
 ```
 
 Use a full BFsort query JSON export with occurrence rows. The command freezes it and reads `objects/<first-two-hex>/<sha256>`.

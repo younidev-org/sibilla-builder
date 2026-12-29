@@ -44,7 +44,7 @@ pub fn valid_sample_id(value: &str) -> bool {
 }
 /// Whole-file byte measurements, available independently of successful PDF parsing.
 /// Ratios are fractions in 0..=1; entropy uses bits per byte.
-#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+#[derive(Debug, Clone, Default, Serialize, Deserialize, PartialEq)]
 pub struct CommonFeatures {
     /// Lowercase SHA-256 of the complete input; an identity/join key, not a predictive feature.
     pub sha256: String,

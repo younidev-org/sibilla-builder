@@ -26,3 +26,13 @@ rustc-ice-*.txt
 .local
 .fixtures
 docs/superpowers
+.agents/
+.aws/
+.codex/
+.env
+.env.*
+*.pem
+*.key
+*.checkpoints/
+.local/
+.fixtures/

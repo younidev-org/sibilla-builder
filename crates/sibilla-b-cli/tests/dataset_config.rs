@@ -7,19 +7,9 @@ use std::process::Command;
 #[test]
 fn dataset_config_exports_aliases_and_resolved_metadata() {
     let dir = tempfile::tempdir().unwrap();
-    std::fs::write(dir.path().join("a.pdf"), b"%PDF-1.7\ninvalid %%EOF").unwrap();
     let binary = env!("CARGO_BIN_EXE_sibilla-b");
     let table = dir.path().join("features.parquet");
-    assert!(
-        Command::new(binary)
-            .args(["--quiet", "extract", "pdf", "-i"])
-            .arg(dir.path().join("a.pdf"))
-            .args(["--type", "benign", "-o"])
-            .arg(&table)
-            .status()
-            .unwrap()
-            .success()
-    );
+    fixture(&table);
     let config = dir.path().join("dataset.toml");
     std::fs::write(&config,"config_version=1\ncommand='dataset'\n[input]\npaths=['features.parquet']\n[output]\npath='dataset'\n[split]\npercentages=[100,0,0]\n[columns]\ngroups=['common.entropy']\n[aliases]\n'common.entropy_global'='byte_entropy'\n[cleanup]\ndrop_all_null=true\ndrop_constant=false\n").unwrap();
     let output = Command::new(binary)
@@ -83,23 +73,11 @@ fn dataset_config_exports_aliases_and_resolved_metadata() {
 #[test]
 fn profile_mismatch_and_legacy_compatibility() {
     let dir = tempfile::tempdir().unwrap();
-    let input = dir.path().join("a.pdf");
-    std::fs::write(&input, b"%PDF-1.7\ninvalid %%EOF").unwrap();
     let binary = env!("CARGO_BIN_EXE_sibilla-b");
     let mut tables = Vec::new();
     for size in [1, 2] {
         let out = dir.path().join(format!("{size}.csv"));
-        assert!(
-            Command::new(binary)
-                .args(["--quiet", "extract", "pdf", "-i"])
-                .arg(&input)
-                .args(["--type", "benign", "-o"])
-                .arg(&out)
-                .args(["--max-size-mb", &size.to_string()])
-                .status()
-                .unwrap()
-                .success()
-        );
+        fixture(&out);
         tables.push(out);
     }
     let p = Command::new(binary)
@@ -134,4 +112,41 @@ fn profile_mismatch_and_legacy_compatibility() {
         .output()
         .unwrap();
     assert!(p.status.success(), "{}", String::from_utf8_lossy(&p.stderr));
+}
+
+fn fixture(table: &std::path::Path) {
+    let fixtures = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures");
+    let name = table.file_name().unwrap().to_str().unwrap();
+    for file in [name.to_owned(), format!(".{name}.config.json")] {
+        std::fs::copy(fixtures.join(&file), table.with_file_name(file)).unwrap();
+    }
+}
+
+#[test]
+fn generated_dataset_template_is_valid_and_noclobber() {
+    let dir = tempfile::tempdir().unwrap();
+    let command = "dataset";
+    let path = dir.path().join(format!("{command}.toml"));
+    let binary = env!("CARGO_BIN_EXE_sibilla-b");
+    let init = || {
+        Command::new(binary)
+            .args(["config", "init", "--command", command, "-o"])
+            .arg(&path)
+            .output()
+            .unwrap()
+    };
+    assert!(init().status.success());
+    let contents = std::fs::read_to_string(&path).unwrap();
+    assert!(contents.contains('#'));
+    assert!(
+        Command::new(binary)
+            .args(["config", "check"])
+            .arg(&path)
+            .output()
+            .unwrap()
+            .status
+            .success()
+    );
+    assert!(!init().status.success());
+    assert_eq!(std::fs::read_to_string(&path).unwrap(), contents);
 }

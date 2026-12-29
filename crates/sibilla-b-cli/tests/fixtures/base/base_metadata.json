@@ -1,0 +1,2518 @@
+{
+  "contract": "sibilla-base-v3",
+  "format_registry": "sibilla-formats-v1",
+  "detector": "sibilla-content-v2",
+  "extractor_version": "1.0.0",
+  "catalog_snapshot": "91a11f1fe5f4f37b66cff3e7e2c86ab1910b33e23680dff8d265c1b8e4e0100b",
+  "catalog_kind": "files",
+  "common_schema_id": "common-v1",
+  "limits": {
+    "max_size_bytes": 67108864,
+    "max_decompressed_bytes": 134217728,
+    "timeout_seconds": 30,
+    "stream_mode": "structural",
+    "decode_images": false
+  },
+  "extraction_profile_sha256": "36d2a0f40067b144c24f6ded35336874580e2c25020a648617e467f160aeee66",
+  "requested_identities": 3,
+  "views": {
+    "pdf": {
+      "format": "pdf",
+      "feature_schema_id": "pdf-static-v6",
+      "columns": [
+        {
+          "id": "common.ascii_ratio",
+          "data_type": "Float64",
+          "unit": "fraction",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_000",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_001",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_002",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_003",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_004",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_005",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_006",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_007",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_008",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_009",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_010",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_011",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_012",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_013",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_014",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_015",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_016",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_017",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_018",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_019",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_020",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_021",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_022",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_023",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_024",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_025",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_026",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_027",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_028",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_029",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_030",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_031",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_032",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_033",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_034",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_035",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_036",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_037",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_038",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_039",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_040",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_041",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_042",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_043",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_044",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_045",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_046",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_047",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_048",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_049",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_050",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_051",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_052",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_053",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_054",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_055",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_056",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_057",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_058",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_059",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_060",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_061",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_062",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_063",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_064",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_065",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_066",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_067",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_068",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_069",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_070",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_071",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_072",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_073",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_074",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_075",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_076",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_077",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_078",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_079",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_080",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_081",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_082",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_083",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_084",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_085",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_086",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_087",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_088",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_089",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_090",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_091",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_092",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_093",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_094",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_095",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_096",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_097",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_098",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_099",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_100",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_101",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_102",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_103",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_104",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_105",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_106",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_107",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_108",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_109",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_110",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_111",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_112",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_113",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_114",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_115",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_116",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_117",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_118",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_119",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_120",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_121",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_122",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_123",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_124",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_125",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_126",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_127",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_128",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_129",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_130",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_131",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_132",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_133",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_134",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_135",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_136",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_137",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_138",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_139",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_140",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_141",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_142",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_143",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_144",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_145",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_146",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_147",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_148",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_149",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_150",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_151",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_152",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_153",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_154",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_155",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_156",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_157",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_158",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_159",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_160",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_161",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_162",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_163",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_164",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_165",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_166",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_167",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_168",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_169",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_170",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_171",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_172",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_173",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_174",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_175",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_176",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_177",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_178",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_179",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_180",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_181",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_182",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_183",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_184",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_185",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_186",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_187",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_188",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_189",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_190",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_191",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_192",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_193",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_194",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_195",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_196",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_197",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_198",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_199",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_200",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_201",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_202",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_203",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_204",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_205",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_206",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_207",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_208",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_209",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_210",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_211",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_212",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_213",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_214",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_215",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_216",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_217",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_218",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_219",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_220",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_221",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_222",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_223",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_224",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_225",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_226",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_227",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_228",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_229",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_230",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_231",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_232",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_233",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_234",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_235",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_236",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_237",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_238",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_239",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_240",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_241",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_242",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_243",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_244",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_245",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_246",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_247",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_248",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_249",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_250",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_251",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_252",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_253",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_254",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.byte_histogram_255",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.entropy_block_max",
+          "data_type": "Float64",
+          "unit": "bits/byte",
+          "applicable": true
+        },
+        {
+          "id": "common.entropy_block_mean",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.entropy_block_min",
+          "data_type": "Float64",
+          "unit": "bits/byte",
+          "applicable": true
+        },
+        {
+          "id": "common.entropy_block_std",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "common.entropy_global",
+          "data_type": "Float64",
+          "unit": "bits/byte",
+          "applicable": true
+        },
+        {
+          "id": "common.high_entropy_block_ratio",
+          "data_type": "Float64",
+          "unit": "fraction",
+          "applicable": true
+        },
+        {
+          "id": "common.printable_ratio",
+          "data_type": "Float64",
+          "unit": "fraction",
+          "applicable": true
+        },
+        {
+          "id": "common.size_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "common.zero_byte_ratio",
+          "data_type": "Float64",
+          "unit": "fraction",
+          "applicable": true
+        },
+        {
+          "id": "pdf.acroform_present",
+          "data_type": "Boolean",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.attachment_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.catalog_action_reference_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.catalog_present",
+          "data_type": "Boolean",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.declared_image_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.decoded_stream_size_max",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.decoded_stream_size_mean",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.decoded_stream_size_min",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.decoded_stream_size_std",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.document_javascript_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.duplicate_object_ids",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.embedded_file_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.encoded_name_raw_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.encrypted",
+          "data_type": "Boolean",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.eof_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.external_host_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.external_uri_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filespec_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_ASCII85Decode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_ASCIIHexDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_CCITTFaxDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_Crypt",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_DCTDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_FlateDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_JBIG2Decode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_JPXDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_LZWDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_RunLengthDecode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_counts_other",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_depth_max",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_depth_mean",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_depth_min",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.filter_depth_std",
+          "data_type": "Float64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.header_offset",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.high_entropy_stream_ratio",
+          "data_type": "Float64",
+          "unit": "fraction",
+          "applicable": false
+        },
+        {
+          "id": "pdf.images_cmyk_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_decoded_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.images_dimension_mismatch_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.images_encoded_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_grayscale_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_image_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_image_mask_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_invalid_parameters_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_max_bits_per_component",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_max_declared_height",
+          "data_type": "Int64",
+          "unit": "pixels",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_max_declared_width",
+          "data_type": "Int64",
+          "unit": "pixels",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_max_decoded_height",
+          "data_type": "Int64",
+          "unit": "pixels",
+          "applicable": false
+        },
+        {
+          "id": "pdf.images_max_decoded_width",
+          "data_type": "Int64",
+          "unit": "pixels",
+          "applicable": false
+        },
+        {
+          "id": "pdf.images_other_color_space_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.images_rgb_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.inaccessible_objects",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.incremental_update_raw_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.javascript_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.linearized",
+          "data_type": "Boolean",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_action_linked_attachments",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_additional_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_annotation_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_annotation_primary_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_attachment_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_attachment_decoded_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_elf_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_executable_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_max_decoded_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_pdf_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_pe_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_script_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_type_mismatch_count",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_attachment_zip_signatures",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_broken_references",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_document_event_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_document_open_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_form_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_javascript_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_javascript_bytes",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_javascript_escape_sequences",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_javascript_long_strings",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_javascript_suspicious_api_tokens",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.malware_launch_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_max_graph_depth",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_navigation_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_page_event_javascript_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_reachable_objects",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_unreachable_objects",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_uri_action_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_url_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_url_ip_literal_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_url_max_length",
+          "data_type": "Int64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.malware_url_unusual_scheme_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.metadata_present",
+          "data_type": "Boolean",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.object_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.object_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.overlapping_stream_role_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.page_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_AA",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_AcroForm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_EmbeddedFile",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_Filespec",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_GoToR",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_ImportData",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_JBIG2Decode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_JS",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_JavaScript",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_Launch",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_ObjStm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_OpenAction",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_RichMedia",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_SubmitForm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_URI",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.parsed_names_XFA",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_stream_size_max",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_stream_size_mean",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_stream_size_min",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_stream_size_std",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_AA",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_AcroForm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_EmbeddedFile",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_Filespec",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_GoToR",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_ImportData",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_JBIG2Decode",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_JS",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_JavaScript",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_Launch",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_ObjStm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_OpenAction",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_RichMedia",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_SubmitForm",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_URI",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.raw_tokens_XFA",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.reference_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.supported_decoded_stream_size_max",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.supported_decoded_stream_size_mean",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.supported_decoded_stream_size_min",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.supported_decoded_stream_size_std",
+          "data_type": "Float64",
+          "unit": "bytes",
+          "applicable": false
+        },
+        {
+          "id": "pdf.suspicious_filter_chain_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.trailing_eof",
+          "data_type": "Boolean",
+          "unit": "bytes",
+          "applicable": true
+        },
+        {
+          "id": "pdf.unknown_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.version",
+          "data_type": "Utf8",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.xref_stream_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": true
+        },
+        {
+          "id": "pdf.xref_table_count",
+          "data_type": "Int64",
+          "unit": "",
+          "applicable": false
+        },
+        {
+          "id": "pdf.open_trigger_javascript_present",
+          "data_type": "Int64",
+          "unit": "indicator",
+          "applicable": true
+        },
+        {
+          "id": "pdf.launch_and_linked_attachment_present",
+          "data_type": "Int64",
+          "unit": "indicator",
+          "applicable": true
+        },
+        {
+          "id": "pdf.script_and_uri_action_present",
+          "data_type": "Int64",
+          "unit": "indicator",
+          "applicable": true
+        },
+        {
+          "id": "pdf.executable_attachment_present",
+          "data_type": "Int64",
+          "unit": "indicator",
+          "applicable": false
+        },
+        {
+          "id": "pdf.unreachable_objects_per_million",
+          "data_type": "Int64",
+          "unit": "per million",
+          "applicable": true
+        }
+      ],
+      "rows": 3
+    }
+  },
+  "artifact_sha256": {
+    "catalog.jsonl": "91a11f1fe5f4f37b66cff3e7e2c86ab1910b33e23680dff8d265c1b8e4e0100b",
+    "features/pdf.parquet": "bdd99889fabd7bb637d18d8d7c22c605e5fa653f546724f4f6c368482f539679",
+    "masks/pdf.parquet": "91580eb5cd78e655aba6a40a09604b51c447d046abe4adca6018badb39a04c39",
+    "outcomes.parquet": "bd31ad622e9ab337faada369dcf0001c7b93d215a44ed1fb1f58d7af1a0293e5",
+    "report.json": "c6284b6d59cdc6dd3d3a22ff7bda8d0a4ba8eef618f88b515dd3d6c87a0ead4f"
+  }
+}

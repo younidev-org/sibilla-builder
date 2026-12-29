@@ -17,4 +17,3 @@ parquet = { version = "60", default-features = false, features = ["arrow"] }
 tempfile = "3"
 libc = "0.2"
 sha2.workspace = true
-sibilla-b-common-features = { path = "../sibilla-b-common-features" }

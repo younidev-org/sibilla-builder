@@ -10,7 +10,7 @@
     <a href="docs/README.md"><img src="https://img.shields.io/badge/Documentation%20Hub-0969DA?style=for-the-badge&amp;logo=mdbook&amp;logoColor=white" alt="Open the Sibilla Dataset Builder documentation hub"></a>
   </p>
 
-  <p>A Rust CLI for static feature extraction and reproducible multi-format datasets.</p>
+  <p>Build reproducible multi-format datasets from Sibilla E feature packages.</p>
 
   <p align="center">
     <a href="#features">Features</a> •
@@ -24,32 +24,33 @@
 
 ## Features
 
-- Extract static features for DOC, DOCX, PDF, PPT, XLS, and XLSX using content and catalog evidence.
-- Read loose files, JSONL manifests, BFsort objects, and cataloged ZIP members.
-- Publish SHA-256 keyed Parquet views, observation masks, and an outcome ledger with labels, provenance, and optional ClamAV results.
+- Read Sibilla E feature packages and standalone PDF tables.
+- Verify hashes, masks, feature profiles, and label consistency before publishing datasets.
 - Assemble reproducible train, validation, and test memberships using frozen assignments or catalog years.
 - Inspect package integrity, extraction outcomes, and feature schemas from the CLI.
 
 > [!CAUTION]
-> Use a dedicated VM or container for untrusted files. Sibilla B reads files statically. See [security limits](SECURITY.md).
+> Process untrusted samples on a dedicated Sibilla E extraction host. See [security limits](SECURITY.md).
 
 ## Quick start
 
 Use `sibilla-b` on Linux 5.6+ (x86-64 or AArch64). See [releases](docs/RELEASES.md) for packaged binaries or [Development](#development) to build from source. For a local release build, use `target/release/sibilla-b`.
 
-### Extract a corpus
+### Produce the base with Sibilla E
+
+Run the following commands on the extraction host. Transfer the finished base directory to the builder host. Sibilla B reads the package directly.
 
 Use a single file or directory with one caller-supplied class. Set `--type` to `benign`, `malicious`, or `unknown`.
 
 ```sh
-sibilla-b extract corpus --files ./samples --type benign -j 4 -o ./base
+sibilla-e extract corpus --files ./samples --type benign -j 4 -o ./base
 sibilla-b inspect ./base --json
 ```
 
 For sorted BFsort ZIP exports, use the Sibilla SQLite inventory to locate and verify each member. Labels and ClamAV verdicts come from the inventory.
 
 ```sh
-sibilla-b extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
+sibilla-e extract corpus --catalog-sqlite ./sibilla-inventory-2020-2025.sqlite \
   --archive-root ./exports -j 4 -o ./malware-base
 ```
 
@@ -57,7 +58,7 @@ Corpus extraction defaults to structural measurements. Use `--stream-mode decode
 
 ### Hand off to Sibilla C
 
-Pass the complete base directory to Sibilla C for offline dataset auditing and split assignment. The package contains format-specific feature Parquet files, observation masks, `outcomes.parquet`, and the frozen manifest. Consult the SQLite catalog for occurrence dates and collection records. Join on `sample_id` in Parquet and `sha256` in SQLite.
+Use the complete base directory with Sibilla B for offline auditing and split assignment. The package contains format-specific feature Parquet files, observation masks, `outcomes.parquet`, and the frozen manifest. Consult the SQLite catalog for occurrence dates and collection records. Join on `sample_id` in Parquet and `sha256` in SQLite.
 
 Freeze the split before computing training weights. Keep the unweighted training set as a baseline for any temporal weighting experiment. Use explicit assignments when the corpus pairs dated malware with undated benign reference files.
 

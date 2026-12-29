@@ -116,7 +116,10 @@ pub fn extraction_schema() -> Arc<Schema> {
         collection_id: Some(String::new()),
         extraction_duration_ms: 0,
         extraction: sibilla_b_schema::Extraction {
-            common_features: Some(sibilla_b_common_features::extract(&[])),
+            common_features: Some(sibilla_b_schema::CommonFeatures {
+                byte_histogram: vec![0.0; 256],
+                ..Default::default()
+            }),
             format_features: Some(PdfFeatures {
                 image_decode_enabled: Some(false),
                 images: Some(sibilla_b_schema::ImageFeatures {

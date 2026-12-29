@@ -1,0 +1,68 @@
+{
+  "command": "extract",
+  "config_version": 1,
+  "feature_profile": {
+    "common_version": "common-v1",
+    "decode_images": false,
+    "decoded_mib": 128,
+    "format": "pdf",
+    "input_mib": 1,
+    "profile_kind": "legacy",
+    "schema": "pdf-v5",
+    "selection": {
+      "groups": [
+        "common.byte_histogram",
+        "common.entropy",
+        "common.size",
+        "pdf.actions",
+        "pdf.attachments",
+        "pdf.image_metadata",
+        "pdf.javascript",
+        "pdf.links",
+        "pdf.stream_statistics",
+        "pdf.structure"
+      ]
+    },
+    "stream_mode": "decoded",
+    "timeout_seconds": 30
+  },
+  "profile_hash": "d432da5b964ff9f8f8dad677438a2873d6f7c95702c24a5d787f2d62ef9a1204",
+  "run_hash": "6f647b5949e20bc1863745eb18a3e1274c4cea3d1f0130a43e27a9daaf4ddc9a",
+  "settings": {
+    "collection_id": null,
+    "decode_images": false,
+    "failures": null,
+    "follow_symlinks": false,
+    "format": null,
+    "input": "a.pdf",
+    "label": "benign",
+    "limit": null,
+    "max_decompressed_mb": 128,
+    "max_size_mb": 1,
+    "no_recursive": false,
+    "output": "1.csv",
+    "presentation": {
+      "color_enabled": false,
+      "quiet": true
+    },
+    "schema_version": false,
+    "selection": {
+      "groups": [
+        "common.byte_histogram",
+        "common.entropy",
+        "common.size",
+        "pdf.actions",
+        "pdf.attachments",
+        "pdf.image_metadata",
+        "pdf.javascript",
+        "pdf.links",
+        "pdf.stream_statistics",
+        "pdf.structure"
+      ]
+    },
+    "source": null,
+    "stream_mode": "decoded",
+    "timeout_seconds": 30,
+    "workers": 4
+  }
+}

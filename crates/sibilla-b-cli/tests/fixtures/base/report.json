@@ -1,0 +1,44 @@
+{
+  "by_cohort": [
+    {
+      "catalog_format": "pdf",
+      "clamav_status": "unknown",
+      "failure_reasons": {
+        "pdf_parse_invalid_xref": 3
+      },
+      "is_malware": false,
+      "outcomes": {
+        "partial": 3
+      },
+      "requested": 3,
+      "usable": 3,
+      "year": null
+    }
+  ],
+  "by_format": {
+    "pdf": {
+      "clamav": {
+        "unknown": 3
+      },
+      "failure_reasons": {
+        "pdf_parse_invalid_xref": 3
+      },
+      "labels": {
+        "benign": 3
+      },
+      "outcomes": {
+        "partial": 3
+      },
+      "requested": 3,
+      "usable": 3
+    }
+  },
+  "catalog_occurrences": 3,
+  "outcomes": {
+    "partial": 3
+  },
+  "policy": "retain_verified_common_features",
+  "requested_identities": 3,
+  "unmatched_clamav_verdicts": 0,
+  "usable_rows": 3
+}

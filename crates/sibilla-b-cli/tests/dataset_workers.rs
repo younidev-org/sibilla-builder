@@ -6,20 +6,8 @@ use std::process::Command;
 #[test]
 fn dataset_workers_preserve_artifacts() {
     let dir = tempfile::tempdir().unwrap();
-    let input = dir.path().join("input.pdf");
-    std::fs::write(&input, b"%PDF-1.7\ninvalid %%EOF").unwrap();
     let table = dir.path().join("input.parquet");
-    assert!(
-        Command::new(env!("CARGO_BIN_EXE_sibilla-b"))
-            .args(["-q", "extract", "pdf", "-i"])
-            .arg(&input)
-            .arg("-o")
-            .arg(&table)
-            .args(["--type", "benign", "--collection-id", "group"])
-            .status()
-            .unwrap()
-            .success()
-    );
+    fixture(&table);
     let mut original = None;
     sibilla_b_output::read(&table, sibilla_b_output::extraction_schema(), |row| {
         original = Some(row);
@@ -95,4 +83,12 @@ fn dataset_workers_preserve_artifacts() {
             .status
             .success()
     );
+}
+
+fn fixture(table: &std::path::Path) {
+    let fixtures = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures");
+    let name = table.file_name().unwrap().to_str().unwrap();
+    for file in [name.to_owned(), format!(".{name}.config.json")] {
+        std::fs::copy(fixtures.join(&file), table.with_file_name(file)).unwrap();
+    }
 }
