@@ -57,7 +57,17 @@ See the [development guide](docs/DEVELOPMENT.md) for tests and checks.
 
 ## Guides
 
-Visit the [documentation hub](docs/README.md) for usage, configuration, dataset preparation, architecture, and releases.
+Browse the [documentation hub](docs/README.md) or start with a task below.
+
+| I want to… | Start here |
+| --- | --- |
+| Find commands for extraction, inspection, and assembly | [CLI usage](docs/USAGE.md) |
+| Extract a corpus from loose files or BFsort exports | [Corpus extraction](docs/MIXED_FORMATS.md) |
+| Assemble and audit dataset splits | [Dataset protocol](docs/DATASET_PROTOCOL.md) |
+| Understand missing values and output columns | [Feature schema](docs/FEATURE_SCHEMA.md) |
+| Build and test the project | [Development](docs/DEVELOPMENT.md) |
+| Handle untrusted files safely | [Security](SECURITY.md) |
+| Use a packaged executable | [Releases](docs/RELEASES.md) |
 
 ## License
 
