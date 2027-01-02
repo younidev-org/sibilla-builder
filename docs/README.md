@@ -7,7 +7,8 @@
 | Assemble a corpus release and check thesis requirements | [Dataset protocol](DATASET_PROTOCOL.md) |
 | Interpret feature views and observation masks | [Feature schema](FEATURE_SCHEMA.md) |
 | Install or package the CLI | [Releases](RELEASES.md) |
-| Work on the Rust crates | [Architecture](ARCHITECTURE.md) |
+| Build and test the project | [Development](DEVELOPMENT.md) |
+| Understand the Rust crates | [Architecture](ARCHITECTURE.md) |
 
 See the [project README](../README.md) for a quick start and [security limits](../SECURITY.md) before processing untrusted files.
 

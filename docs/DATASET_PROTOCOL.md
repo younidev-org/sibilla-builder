@@ -22,13 +22,13 @@ Training receives years before 2024, validation receives 2024, and test receives
 
 ## Thesis release checks
 
-Sibilla E supplies static observations and the outcome ledger. Sibilla B validates the package and publishes split memberships. A uniform baseline uses the approved training rows with equal weights. Use the same frozen profile and held-out identities for comparisons.
+Sibilla E supplies static observations and the outcome ledger. Sibilla B validates the package and publishes split memberships. Freeze the split before computing training weights, and keep the unweighted training set as a baseline for temporal weighting experiments. Use the same frozen profile and held-out identities for comparisons. Use explicit assignments when dated malware is paired with undated benign reference files.
 
 - Reconcile requests, usable rows, and exclusions. Audit coverage by class, format, source, and trusted period, including unknown dates.
 - Review label evidence and related-file isolation before freezing the assignments. Exact hashes only establish exact deduplication.
 - Run the E2 diagnostic extraction pilot and the E3 paired policy audit before freezing the full release. Compare missingness and outcome transitions across policies on the same files.
 - Keep `sample_id` as a join key and `is_malware` as the target. Exclude scan verdicts, acquisition metadata, and extraction diagnostics from predictors. Fit preprocessing on training rows only.
-- Sibilla C or an external curation step can audit groups and attach optional temporal or group-aware weights. Scanner-residual evaluation and model fitting are downstream.
+- Audit groups and prepare any optional temporal or group-aware weights as part of dataset curation. Scanner-residual evaluation and model fitting are downstream.
 
 ## Build from PDF tables
 

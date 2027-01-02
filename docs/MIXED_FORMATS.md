@@ -24,7 +24,7 @@ Under the archive root, keep the relative paths listed in the view, such as `202
 
 Each SHA-256 gets one outcome and at most one feature row. Sibilla E tries indexed copies in year and path order until it verifies the byte size and SHA-256. If every copy fails, the outcome records the first failure. The ledger uses the earliest indexed year when a year is available. The frozen `catalog.jsonl` retains all selected member rows and their provenance.
 
-The inventory's nullable `is_malware` and `clamav_detected` fields supply the class and scanner verdict. The output ledger records the verdict as nullable `is_detected` alongside `clamav_status`. A malware sample ClamAV missed retains `is_malware=true` and `is_detected=false`. Missing scans stay null. Join feature views back to the catalog using `sample_id = sha256`. Sibilla C can balance dates and collections downstream using the catalog metadata.
+The inventory's nullable `is_malware` and `clamav_detected` fields supply the class and scanner verdict. The output ledger records the verdict as nullable `is_detected` alongside `clamav_status`. A malware sample ClamAV missed retains `is_malware=true` and `is_detected=false`. Missing scans stay null. Join feature views back to the catalog using `sample_id = sha256`. Use the catalog metadata to review dates and collections when preparing split assignments for Sibilla B.
 
 ### Read legacy BFsort export tables
 
