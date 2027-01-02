@@ -108,6 +108,16 @@ fn assemble_from(base: &Path, source: SplitSource<'_>, output: &Path) -> Result<
         ),
     };
     let assignments = parse_assignments(&outcomes, &assignment_bytes)?;
+    for split in Partition::ALL {
+        if !assignments.values().any(|row| row.split == split) {
+            eprintln!("warning: {} split is empty", split.name());
+        }
+    }
+    if policy["kind"] == "chronological" {
+        eprintln!(
+            "warning: chronological splits do not enforce component isolation; related files may cross splits"
+        );
+    }
 
     let rooted_output = staging.path();
     let split_schema = Arc::new(Schema::new(vec![

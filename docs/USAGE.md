@@ -14,18 +14,14 @@ See the [corpus guide](MIXED_FORMATS.md) for input layouts, extraction limits, a
 
 ## Try a two-format corpus
 
-Run this on the supported Linux host with `sibilla-e` and `sibilla-b` on your PATH. It reads a small shell fixture and the system's ELF `true` binary as data.
+Run this on the supported Linux host with `sibilla-e` and `sibilla-b` on your PATH. Put a benign PDF and DOCX file in `./samples` first.
 
 ```sh
-demo=$(mktemp -d)
-mkdir "$demo/samples"
-printf '#!/bin/sh\nprintf "hello\\n"\n' > "$demo/samples/example-script"
-cp /bin/true "$demo/samples/example-binary"
-sibilla-e extract corpus --files "$demo/samples" --type benign -o "$demo/base"
-sibilla-b inspect "$demo/base" --json
+sibilla-e extract corpus --files ./samples --type benign -o ./base
+sibilla-b inspect ./base --json
 ```
 
-Look for the `shell` and `elf` feature views in the report.
+Look for the `pdf` and `docx` feature views in the report. Use a new output directory for each run.
 
 ## Standalone PDF tables
 

@@ -12,13 +12,15 @@ sibilla-b dataset assemble --base ./base --assignments ./splits.jsonl -o ./datas
 
 Assembly verifies base checksums, schemas, masks, and joins. Each assignment must refer to a usable labeled observation. Repeated identities and supplied components spanning multiple splits are rejected. Keep the base package, reviewed assignment file, and resulting dataset together. The output contains `splits/{train,validation,test}.parquet` and `dataset_metadata.json`, which records checksums, coverage, and the number of usable labeled identities left unassigned.
 
+Assembly warns when a split is empty. Empty splits are still published.
+
 For year-based membership, use this alternative.
 
 ```sh
 sibilla-b dataset assemble --base ./base --validation-year 2024 --test-year 2025 -o ./chronological
 ```
 
-Training receives years before 2024, validation receives 2024, and test receives 2025 onward. Every usable labeled row needs a year and all three splits need rows. This policy uses the recorded year. Use reviewed frozen assignments for trusted-date rules, unknown-date handling, or component isolation.
+Training receives years before 2024, validation receives 2024, and test receives 2025 onward. Every usable labeled row needs a year and all three splits need rows. This policy uses the recorded year and warns that it does not isolate related components. Use reviewed frozen assignments for trusted-date rules, unknown-date handling, or component isolation.
 
 ## Thesis release checks
 

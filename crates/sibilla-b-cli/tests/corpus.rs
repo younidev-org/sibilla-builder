@@ -46,6 +46,31 @@ fn assemble_offline_from_sibilla_e_base() {
         metadata["split_counts"],
         serde_json::json!({"train":1,"validation":1,"test":1})
     );
+    assert!(!String::from_utf8_lossy(&result.stderr).contains("warning:"));
+    let assignments = fs::read_to_string(fixtures.join("assignments.jsonl")).unwrap();
+    fs::write(
+        dir.path().join("one-split.jsonl"),
+        assignments.lines().next().unwrap(),
+    )
+    .unwrap();
+    let result = Command::new(env!("CARGO_BIN_EXE_sibilla-b"))
+        .current_dir(dir.path())
+        .args([
+            "dataset",
+            "assemble",
+            "--base",
+            "base",
+            "--assignments",
+            "one-split.jsonl",
+            "-o",
+            "one-split",
+        ])
+        .output()
+        .unwrap();
+    assert!(result.status.success());
+    let stderr = String::from_utf8_lossy(&result.stderr);
+    assert!(stderr.contains("warning: validation split is empty"));
+    assert!(stderr.contains("warning: test split is empty"));
     fs::write(base.join("masks/pdf.parquet"), b"modified").unwrap();
     let failure = assemble("invalid");
     assert!(!failure.status.success());
